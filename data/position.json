@@ -1,0 +1,18 @@
+{
+  "vessel": "Stad Amsterdam",
+  "imo": 9185554,
+  "mmsi": 246494000,
+  "status": "Awaiting first AIS update",
+  "updatedAt": null,
+  "positionTs": null,
+  "lat": null,
+  "lon": null,
+  "sog": null,
+  "cog": null,
+  "destination": null,
+  "eta": null,
+  "distanceSailedNm": null,
+  "distanceRemainingNm": null,
+  "history": [],
+  "warning": "No position has been published yet. The map shows the planned route only."
+}

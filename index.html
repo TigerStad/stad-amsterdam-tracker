@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Stad Amsterdam Atlantic crossing tracker">
+  <title>Stad Amsterdam — Atlantic Crossing</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="eyebrow">ATLANTIC PASSAGE · FAMILY TRACKER</div>
+    <h1>Stad Amsterdam</h1>
+    <p class="sub">Tenerife → St Maarten</p>
+  </header>
+
+  <main>
+    <section class="statusbar">
+      <div><span class="label">AIS STATUS</span><strong id="status">Waiting for first update</strong></div>
+      <div><span class="label">LAST POSITION REPORT</span><strong id="reported">Not yet available</strong></div>
+      <div><span class="label">PAGE DATA UPDATED</span><strong id="updated">—</strong></div>
+    </section>
+
+    <section id="map" aria-label="Map showing Stad Amsterdam's Atlantic crossing"></section>
+
+    <section class="stats">
+      <article><span class="label">SPEED</span><strong id="speed">—</strong><small>knots</small></article>
+      <article><span class="label">COURSE</span><strong id="course">—</strong><small>degrees</small></article>
+      <article><span class="label">DISTANCE SAILED</span><strong id="sailed">—</strong><small>nautical miles (reported track)</small></article>
+      <article><span class="label">DISTANCE TO GO</span><strong id="remaining">—</strong><small>nautical miles (direct-line estimate)</small></article>
+    </section>
+
+    <section class="details">
+      <div><span class="label">CURRENT POSITION</span><strong id="position">—</strong></div>
+      <div><span class="label">AIS DESTINATION</span><strong id="destination">—</strong></div>
+      <div><span class="label">AIS ETA</span><strong id="eta">—</strong></div>
+    </section>
+
+    <p class="notice" id="notice">Positions depend on AIS reception and may be delayed or unavailable offshore. This page is for information only, not navigation.</p>
+    <footer>
+      <span>Vessel: IMO 9185554 · MMSI 246494000</span>
+      <span>Map © OpenStreetMap contributors · AIS data attribution: Wingo Marine</span>
+    </footer>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
