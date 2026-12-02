@@ -6,7 +6,7 @@ from urllib.error import HTTPError, URLError
 
 MMSI = "246494000"
 IMO = 9185554
-API_URL = f"https://wingo-marine.com/api/public/v1/vessels/{MMSI}"
+API_URL = f"https://wingo-marine.com/api/public/v1/vessels/{MMSI}?verify=true"
 DATA_FILE = Path("data/position.json")
 LAS_PALMAS = (28.1380, -15.4220)
 SAINT_MARTIN = (18.0672, -63.0923)
@@ -29,7 +29,7 @@ def load_existing():
     return {"history":[]}
 
 def main():
-    if datetime.now(timezone.utc).date() > date(2026, 12, 30):
+    if datetime.now(timezone.utc).date() > date(2027, 1, 5):
         print("Tracking period ended. Skipping Wingo API request.")
         return
 
