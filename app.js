@@ -1,13 +1,13 @@
-const TENERIFE = [28.2916, -16.6291];
-const ST_MAARTEN = [18.0425, -63.0548];
+const LAS_PALMAS = [28.1380, -15.4220];
+const SAINT_MARTIN = [18.0672, -63.0923];
 const map = L.map('map', {scrollWheelZoom:false}).setView([24,-38], 3);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 10, attribution: '&copy; OpenStreetMap contributors'
 }).addTo(map);
 
-L.marker(TENERIFE).addTo(map).bindPopup('Tenerife — departure');
-L.marker(ST_MAARTEN).addTo(map).bindPopup('St Maarten — destination');
-L.polyline([TENERIFE, ST_MAARTEN], {color:'#7f9bad',weight:2,dashArray:'7 8'}).addTo(map);
+L.marker(LAS_PALMAS).addTo(map).bindPopup('Las Palmas — departure');
+L.marker(SAINT_MARTIN).addTo(map).bindPopup('St Martin — destination');
+L.polyline([LAS_PALMAS, SAINT_MARTIN], {color:'#7f9bad',weight:2,dashArray:'7 8'}).addTo(map);
 
 function setText(id, value){document.getElementById(id).textContent = value ?? '—';}
 function fmtDate(value){
@@ -35,7 +35,7 @@ fetch('data/position.json?cache=' + Date.now())
     marker.bindPopup(`<b>Stad Amsterdam</b><br>${coord(d.lat,d.lon)}<br>Reported: ${fmtDate(d.positionTs)}`);
     const pts = (d.history || []).filter(p => p.lat != null && p.lon != null).map(p => [p.lat,p.lon]);
     if(pts.length) L.polyline(pts,{color:'#f4b860',weight:4}).addTo(map);
-    map.fitBounds(L.latLngBounds([TENERIFE,ST_MAARTEN,[d.lat,d.lon]]).pad(0.12));
+    map.fitBounds(L.latLngBounds([LAS_PALMAS,SAINT_MARTIN,[d.lat,d.lon]]).pad(0.12));
   }
   if(d.warning) setText('notice', d.warning);
 })
