@@ -29,11 +29,12 @@ def load_existing():
     return {"history":[]}
 
 def main():
-        if datetime.now(timezone.utc).date() > date(2026, 12, 30):
+    if datetime.now(timezone.utc).date() > date(2026, 12, 30):
         print("Tracking period ended. Skipping Wingo API request.")
         return
 
     api_key = os.environ.get("WINGO_API_KEY")
+
     if not api_key:
         raise SystemExit("Missing WINGO_API_KEY environment variable.")
     req = Request(API_URL, headers={"X-API-Key": api_key, "Accept":"application/json"})
