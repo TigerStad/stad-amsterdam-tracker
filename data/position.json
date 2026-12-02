@@ -1,18 +1,29 @@
 {
-  "vessel": "Stad Amsterdam",
+  "vessel": "STAD AMSTERDAM",
   "imo": 9185554,
   "mmsi": 246494000,
-  "status": "Awaiting first AIS update",
-  "updatedAt": null,
-  "positionTs": null,
-  "lat": null,
-  "lon": null,
-  "sog": null,
-  "cog": null,
-  "destination": null,
-  "eta": null,
-  "distanceSailedNm": null,
-  "distanceRemainingNm": null,
-  "history": [],
-  "warning": "No position has been published yet. The map shows the planned route only."
+  "status": "Position available \u00b7 standard AIS lookup",
+  "updatedAt": "2026-12-02T17:23:54Z",
+  "positionTs": "2026-12-02T16:00:57.331Z",
+  "lat": 35.74757,
+  "lon": -11.18829,
+  "sog": 6.4,
+  "cog": 189,
+  "destination": "ES LPA",
+  "eta": "2026-12-07T15:00:00.000Z",
+  "distanceSailedNm": 0.0,
+  "distanceRemainingNm": 2935.6,
+  "history": [
+    {
+      "lat": 35.74757,
+      "lon": -11.18829,
+      "positionTs": "2026-12-02T16:00:57.331Z",
+      "sog": 6.4,
+      "cog": 189
+    }
+  ],
+  "verification": {},
+  "creditsCost": "1",
+  "creditsRemaining": "196",
+  "warning": "AIS positions can be delayed or absent offshore. Distance sailed is calculated from received AIS reports; distance remaining is a direct-line estimate, not a navigable route."
 }
