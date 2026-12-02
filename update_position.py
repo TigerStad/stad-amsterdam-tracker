@@ -8,8 +8,8 @@ MMSI = "246494000"
 IMO = 9185554
 API_URL = f"https://wingo-marine.com/api/public/v1/vessels/{MMSI}"
 DATA_FILE = Path("data/position.json")
-TENERIFE = (28.2916, -16.6291)
-ST_MAARTEN = (18.0425, -63.0548)
+LAS_PALMAS = (28.1380, -15.4220)
+SAINT_MARTIN = (18.0672, -63.0923)
 NM_PER_KM = 1 / 1.852
 
 def haversine_nm(a, b):
@@ -67,7 +67,7 @@ def main():
         sailed = 0.0
         for a,b in zip(history, history[1:]):
             sailed += haversine_nm((a["lat"],a["lon"]),(b["lat"],b["lon"]))
-        remaining = haversine_nm((lat,lon), ST_MAARTEN)
+        remaining = haversine_nm((lat,lon), SAINT_MARTIN)
         verification = vessel.get("verification") or {}
         verify_status = verification.get("status","not requested")
         result = {
