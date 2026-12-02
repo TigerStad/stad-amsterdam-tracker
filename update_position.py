@@ -29,7 +29,7 @@ def load_existing():
     return {"history":[]}
 
 def main():
-    if datetime.now(timezone.utc).date() > date(2026, 12, 30):
+        if datetime.now(timezone.utc).date() > date(2026, 12, 30):
         print("Tracking period ended. Skipping Wingo API request.")
         return
 
