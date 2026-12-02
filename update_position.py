@@ -1,5 +1,5 @@
 import json, math, os
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
@@ -29,6 +29,10 @@ def load_existing():
     return {"history":[]}
 
 def main():
+    if datetime.now(timezone.utc).date() > date(2026, 12, 30):
+        print("Tracking period ended. Skipping Wingo API request.")
+        return
+
     api_key = os.environ.get("WINGO_API_KEY")
     if not api_key:
         raise SystemExit("Missing WINGO_API_KEY environment variable.")
