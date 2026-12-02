@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   schedule:
     # Once daily at 12:15 UTC. Uses the standard vessel lookup; no satellite verification request.
-    - cron: "15 12 * * *"
+    - - cron: "0 */4 * * *"
 
 permissions:
   contents: write
