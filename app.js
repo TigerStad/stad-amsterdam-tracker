@@ -5,8 +5,32 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 10, attribution: '&copy; OpenStreetMap contributors'
 }).addTo(map);
 
-L.marker(LAS_PALMAS).addTo(map).bindPopup('Las Palmas — departure');
-L.marker(SAINT_MARTIN).addTo(map).bindPopup('St Martin — destination');
+function makePin(letter, color) {
+  return L.divIcon({
+    className: '',
+    html: `<div style="width:32px;height:32px;border:3px solid white;border-radius:50%;background:${color};color:white;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;box-shadow:0 1px 5px #0008;">${letter}</div>`,
+    iconSize: [32, 32],
+    iconAnchor: [16, 16],
+    popupAnchor: [0, -18]
+  });
+}
+
+const startIcon = makePin('S', '#dc3545');
+const endIcon = makePin('F', '#198754');
+
+const shipIcon = L.divIcon({
+  className: '',
+  html: '<div style="width:38px;height:38px;border:2px solid white;border-radius:50%;background:#17364a;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 1px 5px #0008;">🚢</div>',
+  iconSize: [38, 38],
+  iconAnchor: [19, 19],
+  popupAnchor: [0, -20]
+});
+
+L.marker(LAS_PALMAS, {icon: startIcon}).addTo(map)
+  .bindPopup('Las Palmas — departure');
+
+L.marker(SAINT_MARTIN, {icon: endIcon}).addTo(map)
+  .bindPopup('Marigot Bay, Saint Martin — destination');
 L.polyline([LAS_PALMAS, SAINT_MARTIN], {color:'#7f9bad',weight:2,dashArray:'7 8'}).addTo(map);
 
 function setText(id, value){document.getElementById(id).textContent = value ?? '—';}
@@ -31,7 +55,7 @@ fetch('data/position.json?cache=' + Date.now())
   setText('destination', d.destination || '—');
   setText('eta', fmtDate(d.eta));
   if(d.lat != null && d.lon != null){
-    const marker = L.marker([d.lat,d.lon]).addTo(map);
+    const marker = L.marker([d.lat,d.lon], {icon: shipIcon}).addTo(map);
     marker.bindPopup(`<b>Stad Amsterdam</b><br>${coord(d.lat,d.lon)}<br>Reported: ${fmtDate(d.positionTs)}`);
     const pts = (d.history || []).filter(p => p.lat != null && p.lon != null).map(p => [p.lat,p.lon]);
     if(pts.length) L.polyline(pts,{color:'#f4b860',weight:4}).addTo(map);
