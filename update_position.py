@@ -6,7 +6,7 @@ from urllib.error import HTTPError, URLError
 
 MMSI = "246494000"
 IMO = 9185554
-API_URL = f"https://wingo-marine.com/api/public/v1/vessels/{MMSI}?verify=true"
+API_URL = f"https://wingo-marine.com/api/public/v1/vessels/{MMSI}"
 DATA_FILE = Path("data/position.json")
 LAS_PALMAS = (28.1380, -15.4220)
 SAINT_MARTIN = (18.0672, -63.0923)
