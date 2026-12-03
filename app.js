@@ -20,7 +20,16 @@ const endIcon = makePin('F', '#198754');
 
 const shipIcon = L.divIcon({
   className: '',
-  html: '<div style="width:38px;height:38px;border:2px solid white;border-radius:50%;background:#17364a;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 1px 5px #0008;">🚢</div>',
+  html: `<div style="width:38px;height:38px;border:2px solid white;border-radius:50%;background:#17364a;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 5px #0008;">
+    <svg width="29" height="29" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+      <path d="M31 7 V43" stroke="white" stroke-width="2.5" fill="none"/>
+      <path d="M31 10 L31 37 L13 37 Z" fill="#ffffff"/>
+      <path d="M34 16 L34 37 L52 37 Z" fill="#d9e8ef"/>
+      <path d="M29 22 L29 37 L18 37 Z" fill="#ffffff"/>
+      <path d="M8 44 Q31 49 56 44 L49 55 L17 55 Z" fill="#ffffff"/>
+      <path d="M5 59 Q31 55 59 59" stroke="#8ecae6" stroke-width="2" fill="none"/>
+    </svg>
+  </div>`,
   iconSize: [38, 38],
   iconAnchor: [19, 19],
   popupAnchor: [0, -20]
