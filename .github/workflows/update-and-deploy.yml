@@ -3,7 +3,7 @@ name: Update Stad Amsterdam tracker
 on:
   workflow_dispatch:
   schedule:
-    # Once daily at 12:15 UTC. Uses the standard vessel lookup; no satellite verification request.
+    # Every four hours UTC. Standard vessel lookup.
     - cron: "0 */4 * * *"
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
         uses: actions/setup-python@v5
