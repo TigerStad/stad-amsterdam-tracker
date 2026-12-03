@@ -3,7 +3,7 @@
   "imo": 9185554,
   "mmsi": 246494000,
   "status": "Position available \u00b7 standard AIS lookup",
-  "updatedAt": "2026-12-03T16:37:15Z",
+  "updatedAt": "2026-12-03T16:43:36Z",
   "positionTs": "2026-12-03T00:34:16.985Z",
   "lat": 34.89049,
   "lon": -11.48201,
@@ -45,6 +45,6 @@
   ],
   "verification": {},
   "creditsCost": "1",
-  "creditsRemaining": "185",
+  "creditsRemaining": "184",
   "warning": "AIS positions can be delayed or absent offshore. Distance sailed is calculated from received AIS reports; distance remaining is a direct-line estimate, not a navigable route."
 }
