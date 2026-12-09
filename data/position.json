@@ -3,12 +3,12 @@
   "imo": 9185554,
   "mmsi": 246494000,
   "status": "Position available \u00b7 standard AIS lookup",
-  "updatedAt": "2026-12-09T00:52:01Z",
-  "positionTs": "2026-12-09T00:21:50.918Z",
-  "lat": 28.137999999999998,
-  "lon": -15.421598333333332,
+  "updatedAt": "2026-12-09T05:15:56Z",
+  "positionTs": "2026-12-09T05:12:45.896Z",
+  "lat": 28.1379078,
+  "lon": -15.4217697,
   "sog": 0,
-  "cog": 317,
+  "cog": 157,
   "destination": "ES LPA",
   "eta": "2026-12-07T14:30:00.000Z",
   "distanceSailedNm": 647.8,
@@ -216,10 +216,17 @@
       "positionTs": "2026-12-09T00:21:50.918Z",
       "sog": 0,
       "cog": 317
+    },
+    {
+      "lat": 28.1379078,
+      "lon": -15.4217697,
+      "positionTs": "2026-12-09T05:12:45.896Z",
+      "sog": 0,
+      "cog": 157
     }
   ],
   "verification": {},
   "creditsCost": "1",
-  "creditsRemaining": "150",
+  "creditsRemaining": "149",
   "warning": "AIS positions can be delayed or absent offshore. Distance sailed is calculated from received AIS reports; distance remaining is a direct-line estimate, not a navigable route."
 }
