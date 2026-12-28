@@ -3,12 +3,12 @@
   "imo": 9185554,
   "mmsi": 246494000,
   "status": "Position available \u00b7 standard AIS lookup",
-  "updatedAt": "2026-12-28T08:50:37Z",
-  "positionTs": "2026-12-28T08:20:25.799Z",
+  "updatedAt": "2026-12-28T12:37:32Z",
+  "positionTs": "2026-12-28T12:20:37.812Z",
   "lat": 18.0776467,
   "lon": -63.0980892,
-  "sog": 0.2,
-  "cog": 174,
+  "sog": 0,
+  "cog": 229,
   "destination": "MF MAR",
   "eta": "2026-12-07T14:30:00.000Z",
   "distanceSailedNm": 3370.2,
@@ -419,10 +419,17 @@
       "positionTs": "2026-12-28T08:20:25.799Z",
       "sog": 0.2,
       "cog": 174
+    },
+    {
+      "lat": 18.0776467,
+      "lon": -63.0980892,
+      "positionTs": "2026-12-28T12:20:37.812Z",
+      "sog": 0,
+      "cog": 229
     }
   ],
   "verification": {},
   "creditsCost": "1",
-  "creditsRemaining": "34",
+  "creditsRemaining": "33",
   "warning": "AIS positions can be delayed or absent offshore. Distance sailed is calculated from received AIS reports; distance remaining is a direct-line estimate, not a navigable route."
 }
