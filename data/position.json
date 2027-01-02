@@ -3,16 +3,16 @@
   "imo": 9185554,
   "mmsi": 246494000,
   "status": "Position available \u00b7 standard AIS lookup",
-  "updatedAt": "2027-01-02T00:58:26Z",
-  "positionTs": "2027-01-02T00:15:55.065Z",
-  "lat": 18.1087363,
-  "lon": -63.0634915,
+  "updatedAt": "2027-01-02T10:57:44Z",
+  "positionTs": "2027-01-02T10:24:32.203Z",
+  "lat": 18.1077825,
+  "lon": -63.0639458,
   "sog": 0.1,
-  "cog": 143,
+  "cog": 268,
   "destination": "MF CCE",
   "eta": "2026-12-07T14:30:00.000Z",
-  "distanceSailedNm": 3373.2,
-  "distanceRemainingNm": 3.0,
+  "distanceSailedNm": 3373.3,
+  "distanceRemainingNm": 2.9,
   "history": [
     {
       "lat": 35.74757,
@@ -587,10 +587,17 @@
       "positionTs": "2027-01-02T00:15:55.065Z",
       "sog": 0.1,
       "cog": 143
+    },
+    {
+      "lat": 18.1077825,
+      "lon": -63.0639458,
+      "positionTs": "2027-01-02T10:24:32.203Z",
+      "sog": 0.1,
+      "cog": 268
     }
   ],
   "verification": {},
   "creditsCost": "1",
-  "creditsRemaining": "10",
+  "creditsRemaining": "9",
   "warning": "AIS positions can be delayed or absent offshore. Distance sailed is calculated from received AIS reports; distance remaining is a direct-line estimate, not a navigable route."
 }
